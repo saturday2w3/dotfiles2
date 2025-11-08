@@ -1,0 +1,5 @@
+{
+      "label": "a_pile_of_old_playing_cards.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_pile_of_old_playing_cards.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_pile_of_old_playing_cards.jpg"
+    }

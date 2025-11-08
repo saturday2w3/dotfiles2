@@ -1,0 +1,5 @@
+{
+      "label": "a_room_with_a_table_and_graffiti_on_the_wall.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_room_with_a_table_and_graffiti_on_the_wall.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_room_with_a_table_and_graffiti_on_the_wall.jpg"
+    }

@@ -1,0 +1,5 @@
+{
+      "label": "wallhaven-mdmkry.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/wallhaven-mdmkry.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/wallhaven-mdmkry.jpg"
+    }

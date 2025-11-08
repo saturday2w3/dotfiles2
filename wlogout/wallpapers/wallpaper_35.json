@@ -1,0 +1,5 @@
+{
+      "label": "a_branch_with_white_flowers.png",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_branch_with_white_flowers.png' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_branch_with_white_flowers.png"
+    }

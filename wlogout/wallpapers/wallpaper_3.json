@@ -1,0 +1,5 @@
+{
+      "label": "a_close_up_of_a_bridge.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_close_up_of_a_bridge.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_close_up_of_a_bridge.jpg"
+    }

@@ -1,0 +1,5 @@
+{
+      "label": "people_walking_on_a_platform.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/people_walking_on_a_platform.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/people_walking_on_a_platform.jpg"
+    }

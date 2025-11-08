@@ -1,0 +1,5 @@
+{
+      "label": "a_red_and_blue_image_of_a_woman's_face.png",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_red_and_blue_image_of_a_woman's_face.png' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_red_and_blue_image_of_a_woman's_face.png"
+    }

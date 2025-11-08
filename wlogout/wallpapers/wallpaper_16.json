@@ -1,0 +1,5 @@
+{
+      "label": "a_train_on_a_track.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_train_on_a_track.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_train_on_a_track.jpg"
+    }

@@ -1,0 +1,5 @@
+{
+      "label": "a_building_with_a_walkway_and_trees.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_building_with_a_walkway_and_trees.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_building_with_a_walkway_and_trees.jpg"
+    }

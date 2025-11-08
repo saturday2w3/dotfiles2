@@ -1,0 +1,5 @@
+{
+      "label": "a_cat_looking_at_the_camera.png",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_cat_looking_at_the_camera.png' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_cat_looking_at_the_camera.png"
+    }

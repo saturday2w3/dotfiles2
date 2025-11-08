@@ -1,0 +1,5 @@
+{
+      "label": "clouds_above_a_mountain.png",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/clouds_above_a_mountain.png' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/clouds_above_a_mountain.png"
+    }

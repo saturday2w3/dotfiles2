@@ -1,0 +1,5 @@
+{
+      "label": "a_group_of_bamboo_trees_01.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_group_of_bamboo_trees_01.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_group_of_bamboo_trees_01.jpg"
+    }

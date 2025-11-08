@@ -1,0 +1,5 @@
+{
+      "label": "a_van_in_a_field_with_a_bicycle_and_a_mountain_in_the_background.jpg",
+      "cmd": "swww img '/home/saturday/Pictures/Wallpapers/a_van_in_a_field_with_a_bicycle_and_a_mountain_in_the_background.jpg' --transition-type any --transition-fps 60 --transition-duration 1",
+      "icon": "/home/saturday/Pictures/Wallpapers/a_van_in_a_field_with_a_bicycle_and_a_mountain_in_the_background.jpg"
+    }
